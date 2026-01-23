@@ -70,7 +70,8 @@
 
 ### 📫 Contact Me
 <div align="center">
-
+  
+[![TelegramChannel](https://img.shields.io/badge/Telegram-@dizzderX-26A5E4?style=for-the-badge&logo=telegram)](https://t.me/DizzDerX)
 [![Telegram](https://img.shields.io/badge/Telegram-@dizzder-26A5E4?style=for-the-badge&logo=telegram)](https://t.me/dizzder)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail)](boykuattous@email.com)
 
