@@ -17,7 +17,7 @@
 ### 🌙 About me
 🥀 Programming for about **4 years**  
 🐍 First language — **Python**  
-⚔️ Anime • Code • Dark aesthetics  
+⚔️ Anime • Code • Just Myself 
 
 ---
 
