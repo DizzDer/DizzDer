@@ -19,12 +19,21 @@
 🐍 First language — **Python**  
 ⚔️ Love coding, anime & dark themes  
 
-💻 **Languages I use:**  
-- C++  
-- C#  
-- JavaScript  
-- SQL  
-- Python  
+---
+
+### 💻 Programming Languages
+<div align="center">
+
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
+
+</div>
 
 ---
 
@@ -42,7 +51,7 @@
 
 ### 🛠 Tech Stack
 <div align="center">
-<img src="https://skillicons.dev/icons?i=cpp,python,cs,js,html,css,sql,git,linux&theme=dark" />
+<img src="https://skillicons.dev/icons?i=cpp,python,cs,js,html,css,sql,bash,git,linux,docker&theme=dark" />
 </div>
 
 ---
