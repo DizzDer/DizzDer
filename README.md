@@ -1,16 +1,19 @@
-## Hi there 👋
+## 👋 Welcome to my bio
 
-<!--
-**DizzDer/DizzDer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Name:** Kuat  
+**Age:** 18  
+**Username:** @dizzder  
 
-Here are some ideas to get you started:
+💻 **About me**  
+I’m a programmer with ~4 years of experience.  
+My first programming language was **Python** 🥀  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 **Current focus**  
+- **C++ — Middle level (main language)**  
+- Also working with: **C#, JavaScript, SQL, Python** 😈  
+
+🌐 **Development**  
+- Frontend Developer  
+- Backend Developer  
+
+📈 Always improving my skills and building projects.
