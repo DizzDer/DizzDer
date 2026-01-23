@@ -49,7 +49,7 @@
 
 ---
 
-### 🛠 Tech Stack (POPULAR 🔥)
+### 🛠 Tech Stack 
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=cpp,python,cs,js,html,css,react,nodejs,express,fastapi,django,postgres,mysql,redis,git,github,linux,docker&theme=dark" />
