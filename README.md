@@ -2,7 +2,7 @@
 
 <img src="https://i.pinimg.com/originals/6a/9d/1a/6a9d1a5b6a4b7a7f0b9a0f9f0e5c9c6b.gif" width="520"/>
 
-##  Welcome to my anime bio 
+##  Welcome to my bio 
 
 **Name:** Kuat  
 **Age:** 18  
