@@ -59,10 +59,14 @@
 ---
 
 ### 📊 GitHub Stats
+
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dizzder&show_icons=true&theme=tokyonight&border_radius=20)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=dizzder&layout=compact&theme=tokyonight&border_radius=20)
+![Kuat's GitHub Stats](https://github-readme-stats.vercel.app/api?username=dizzder&show_icons=true&theme=radical&hide_title=false&count_private=true&include_all_commits=true&border_radius=20)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dizzder&layout=compact&theme=radical&hide_title=false&border_radius=20)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=dizzder&theme=radical&hide_border=false)
 
 </div>
 
