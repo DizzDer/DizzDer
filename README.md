@@ -31,9 +31,6 @@
 ![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white)
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 
 </div>
 
@@ -43,19 +40,19 @@
 <div align="center">
 
 <img src="https://img.shields.io/badge/✨%20Frontend%20Developer-FF69B4?style=for-the-badge&logo=react&logoColor=white"/>
-<img src="https://img.shields.io/badge/⚙️%20Backend%20Developer-8A2BE2?style=for-the-badge&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/⚙️%20Backend%20Developer-8A2BE2?style=for-the-badge&logo=node.js&logoColor=white"/>
 <img src="https://img.shields.io/badge/📊%20Data%20Science-4169E1?style=for-the-badge&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/🛡%20Cyber%20Security-000000?style=for-the-badge&logo=hackthebox&logoColor=green"/>
-<img src="https://img.shields.io/badge/🚀%20HPC-2E3440?style=for-the-badge&logo=nvidia&logoColor=76B900"/>
+<img src="https://img.shields.io/badge/🚀%20HPC-76B900?style=for-the-badge&logo=nvidia&logoColor=black"/>
 
 </div>
 
 ---
 
-### 🛠 Tech Stack (MAXIMUM JUICE 🔥)
+### 🛠 Tech Stack (POPULAR 🔥)
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cpp,python,cs,js,ts,html,css,sql,bash,go,rust,git,github,linux,docker,kubernetes,nginx,react,nodejs,fastapi,postgres,mysql,redis,graphql,opencv,tensorflow,pytorch,latex&theme=dark" />
+<img src="https://skillicons.dev/icons?i=cpp,python,cs,js,html,css,react,nodejs,express,fastapi,django,postgres,mysql,redis,git,github,linux,docker&theme=dark" />
 
 </div>
 
@@ -83,6 +80,7 @@
 ---
 
 <div align="center">
+
 
 🌸 *“Code like an anime protagonist — silently, beautifully, deadly.”* 🌸
 
