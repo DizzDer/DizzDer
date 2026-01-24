@@ -58,6 +58,17 @@
 
 ---
 
+<div>
+
+
+  ![Visitor Count](https://count.getloli.com/@:dizzder?theme=waifu)
+
+
+
+</div>
+
+---
+
 ### 📊 GitHub Stats
 
 <div align="center">
