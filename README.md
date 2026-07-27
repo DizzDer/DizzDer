@@ -5,7 +5,7 @@
 ##  Welcome to my bio 
 
 **Name:** Kuat  
-**Age:** 18  
+**Age:** 19  
 **Username:** @dizzder  
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&pause=800&center=true&vCenter=true&width=900&height=90&lines=🌸+Frontend+Developer+🌸;💜+Backend+Developer+💜;💙+Data+Science+💙;🛡+Cyber+Security+🛡;🚀+HPC+Enthusiast+🚀;🌈+Anime+Enjoyer+🌈)
