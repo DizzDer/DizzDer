@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/night-coding.gif">
+  <img src="assets/night-coding.jpg" width="1080" alt="A programmer at a window above the city. Cherry petals drift past as two lines of C++ parse and schedule a build.">
+</picture>
+
 # Hey, I'm Kuat
 
 I started coding with Python about four years ago. These days I write C++ tools and web apps. I'm also into anime.
@@ -15,6 +20,11 @@ I started coding with Python about four years ago. These days I write C++ tools 
 
 ### A few other things I've built
 
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/project-terminal.gif">
+  <img src="assets/project-terminal.png" alt="The terminal lists bounded-executor, durable-journal, dag-planner and Async-price-tracker-.">
+</picture>
+
 - [durable-journal](https://github.com/DizzDer/durable-journal) — a log that can recover if the last write stops halfway through a record.
 - [bounded-executor](https://github.com/DizzDer/bounded-executor) — a C++ thread pool with a hard limit on how much work can queue up.
 - [Async Price Tracker](https://github.com/DizzDer/Async-price-tracker-) — a Python service that keeps a price history and sends an alert when a price drops below your target.
@@ -27,5 +37,12 @@ I started coding with Python about four years ago. These days I write C++ tools 
 - **Data & tooling** · PostgreSQL, MySQL, Redis, Git, GitHub, Linux, Docker
 
 </details>
+
+### Find me
+
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/night-train.gif">
+  <img src="assets/night-train.png" width="960" alt="A pixel-art train crosses a viaduct above the city at night.">
+</picture>
 
 [Email](mailto:kuatkanatuly2007@gmail.com) · [Telegram](https://t.me/dizzder) · [My Telegram channel](https://t.me/DizzDerX) · [X](https://x.com/DizzDerX)
